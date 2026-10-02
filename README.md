@@ -10,8 +10,8 @@
   > **Automated Hardware Detection & Silent Driver Deployment Engine for Enterprise Infrastructure**  
   > *Zero-Touch Automation | PowerShell / CLI Core* 
  
-> **Lead Developer:** `Eng. Jameel Hawary`  
-> **Legends Team:** `Shrouq Al-Hazmi` | `Raghad Al-Shanbari` | `Tala Al-Qurashi` | `Turki Al-Sulami`
+
+> **Legends Team:** `Shrouq Al-Hazmi` | `Raghad Al-Shanbari` | `Jameel Hawary` | `Turki Al-Sulami`
 
 ---
 
